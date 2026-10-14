@@ -30,8 +30,12 @@
 
 #pragma once
 
+#ifdef IOS_ENABLED
+
 #include "drivers/apple_embedded/godot_view_apple_embedded.h"
 
 @interface GDTViewIOS : GDTView
 
 @end
+
+#endif // IOS_ENABLED

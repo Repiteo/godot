@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include <windows.h>
 
 // Crash handler exception only enabled with MSVC
@@ -54,3 +56,5 @@ public:
 	CrashHandler();
 	~CrashHandler();
 };
+
+#endif // WINDOWS_ENABLED

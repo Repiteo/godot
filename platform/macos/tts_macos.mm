@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "tts_macos.h"
 
 #include "servers/display/display_server.h"
@@ -169,3 +171,5 @@
 }
 
 @end
+
+#endif // MACOS_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "display_server_macos_base.h"
 
 #include "core/os/process_id.h"
@@ -448,3 +450,5 @@ public:
 	DisplayServerMacOS(const String &p_rendering_driver, DisplayServerEnums::WindowMode p_mode, DisplayServerEnums::VSyncMode p_vsync_mode, uint32_t p_flags, const Vector2i *p_position, const Vector2i &p_resolution, int p_screen, DisplayServerEnums::Context p_context, int64_t p_parent_window, Error &r_error);
 	~DisplayServerMacOS();
 };
+
+#endif // MACOS_ENABLED

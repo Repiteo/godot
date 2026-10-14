@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #ifndef GLES_API_ENABLED
 #define GLES_API_ENABLED // Allow using GLES.
 #endif
@@ -39,3 +41,5 @@
 #define eglGetProcAddress(n) static_assert(false, "Usage of eglGetProcessAddress() on the web is a bug.")
 
 #include "platform/web/godot_webgl2.h" // IWYU pragma: export.
+
+#endif // WEB_ENABLED

@@ -28,9 +28,9 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
-#include "windows_utils.h"
-
 #ifdef WINDOWS_ENABLED
+
+#include "windows_utils.h"
 
 #include "core/error/error_macros.h"
 #include "core/io/dir_access.h"

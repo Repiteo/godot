@@ -30,4 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #include <thirdparty/glad/glad/egl.h> // IWYU pragma: export.
+
+#endif // LINUXBSD_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #ifdef VULKAN_ENABLED
 
 #include "drivers/vulkan/rendering_context_driver_vulkan.h"
@@ -54,3 +56,5 @@ public:
 };
 
 #endif // VULKAN_ENABLED
+
+#endif // ANDROID_ENABLED

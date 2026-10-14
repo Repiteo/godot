@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef VISIONOS_ENABLED
+
 #import "gc_keyboard_handler.h"
 
 #include "core/os/keyboard.h"
@@ -278,3 +280,5 @@ void GCKeyboardHandler::stop() {
 		keyboard_disconnect_observer = nil;
 	}
 }
+
+#endif // VISIONOS_ENABLED

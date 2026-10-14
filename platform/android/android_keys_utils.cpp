@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "android_keys_utils.h"
 
 Key godot_code_from_android_code(unsigned int p_code) {
@@ -47,3 +49,5 @@ KeyLocation godot_location_from_android_code(unsigned int p_code) {
 	}
 	return KeyLocation::UNSPECIFIED;
 }
+
+#endif // ANDROID_ENABLED

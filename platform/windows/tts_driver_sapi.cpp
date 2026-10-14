@@ -28,9 +28,10 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 #include "tts_driver_sapi.h"
 
-#include "core/object/callable_mp.h"
 #include "servers/display/display_server.h"
 
 TTSDriverSAPI *TTSDriverSAPI::singleton = nullptr;
@@ -272,3 +273,5 @@ TTSDriverSAPI::~TTSDriverSAPI() {
 	}
 	singleton = nullptr;
 }
+
+#endif // WINDOWS_ENABLED

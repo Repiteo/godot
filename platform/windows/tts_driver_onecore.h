@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include "tts_driver.h"
 #include "winrt_utils.h"
 
@@ -93,3 +95,5 @@ public:
 	TTSDriverOneCore();
 	~TTSDriverOneCore();
 };
+
+#endif // WINDOWS_ENABLED

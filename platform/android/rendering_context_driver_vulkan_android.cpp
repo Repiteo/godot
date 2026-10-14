@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "rendering_context_driver_vulkan_android.h"
 
 #ifdef VULKAN_ENABLED
@@ -65,3 +67,5 @@ bool RenderingContextDriverVulkanAndroid::_use_validation_layers() const {
 }
 
 #endif // VULKAN_ENABLED
+
+#endif // ANDROID_ENABLED

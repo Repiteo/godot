@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef IOS_ENABLED
+
 #import "godot_app_delegate_ios.h"
 
 #import "drivers/apple_embedded/godot_app_delegate_service_apple_embedded.h"
@@ -39,3 +41,5 @@
 }
 
 @end
+
+#endif // IOS_ENABLED

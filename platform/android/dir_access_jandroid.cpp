@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "dir_access_jandroid.h"
 
 #include "jni_utils.h"
@@ -362,3 +364,5 @@ void DirAccessJAndroid::dir_close(int p_id) {
 		env->CallVoidMethod(dir_access_handler, _dir_close, p_id);
 	}
 }
+
+#endif // ANDROID_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #include "os_macos.h"
 
 #include "core/extension/godot_instance.h"
@@ -71,3 +73,5 @@ void libgodot_destroy_godot_instance(GDExtensionObjectPtr p_godot_instance) {
 		Main::cleanup();
 	}
 }
+
+#endif // MACOS_ENABLED

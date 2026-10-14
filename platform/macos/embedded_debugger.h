@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "core/templates/hash_map.h"
 #include "core/variant/array.h"
 
@@ -68,3 +70,5 @@ public:
 	static Error parse_message(void *p_user, const String &p_msg, const Array &p_args, bool &r_captured);
 #endif
 };
+
+#endif // MACOS_ENABLED

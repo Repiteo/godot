@@ -92,4 +92,4 @@ public:
 
 GODOT_CLANG_WARNING_POP
 
-#endif // MACOS_ENABLED && GLES3_ENABLED
+#endif // defined(MACOS_ENABLED) && defined(GLES3_ENABLED)

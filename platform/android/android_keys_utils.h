@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "core/os/keyboard.h"
 
 #include <android/input.h>
@@ -195,3 +197,5 @@ static AndroidGodotLocationPair android_godot_location_pairs[] = {
 };
 
 KeyLocation godot_location_from_android_code(unsigned int p_code);
+
+#endif // ANDROID_ENABLED

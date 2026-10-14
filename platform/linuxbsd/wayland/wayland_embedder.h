@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #ifdef WAYLAND_ENABLED
 
 #ifdef TOOLS_ENABLED
@@ -721,3 +723,5 @@ public:
 #endif // TOOLS_ENABLED
 
 #endif // WAYLAND_ENABLED
+
+#endif // LINUXBSD_ENABLED

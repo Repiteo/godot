@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef IOS_ENABLED
+
 #import "display_layer_ios.h"
 
 #import "display_server_ios.h"
@@ -193,3 +195,5 @@
 
 @end
 #endif
+
+#endif // IOS_ENABLED

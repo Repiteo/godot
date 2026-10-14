@@ -30,4 +30,8 @@
 
 #pragma once
 
+#ifdef VISIONOS_ENABLED
+
 #import "drivers/apple_embedded/platform_config.h"
+
+#endif // VISIONOS_ENABLED

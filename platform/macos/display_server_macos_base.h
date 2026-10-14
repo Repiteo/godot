@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "core/os/thread_safe.h"
 #include "core/typedefs.h" // IWYU pragma: keep. Prevent macOS `MAX`/`MIN` from being defined.
 #include "servers/display/display_server.h"
@@ -186,3 +188,5 @@ public:
 	DisplayServerMacOSBase();
 	~DisplayServerMacOSBase();
 };
+
+#endif // MACOS_ENABLED

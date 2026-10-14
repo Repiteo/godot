@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "key_mapping_xkb.h"
 
 #ifdef SOWRAP_ENABLED
@@ -415,3 +417,5 @@ KeyLocation KeyMappingXKB::get_location(unsigned int p_code) {
 	}
 	return KeyLocation::UNSPECIFIED;
 }
+
+#endif // LINUXBSD_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include "godot_js.h"
 
 #include "core/debugger/remote_debugger_peer.h"
@@ -63,3 +65,5 @@ public:
 	RemoteDebuggerPeerMessagePort(int p_id = -1);
 	virtual ~RemoteDebuggerPeerMessagePort();
 };
+
+#endif // WEB_ENABLED

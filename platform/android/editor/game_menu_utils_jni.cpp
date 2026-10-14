@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#if defined(ANDROID_ENABLED) && defined(EDITOR_ENABLED)
+
 #include "game_menu_utils_jni.h"
 
 #ifdef TOOLS_ENABLED
@@ -179,3 +181,5 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_editor_utils_GameMenuUtils_set
 #endif
 }
 }
+
+#endif // defined(ANDROID_ENABLED) && defined(EDITOR_ENABLED)

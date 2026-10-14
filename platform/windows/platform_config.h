@@ -30,4 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include <malloc.h>
+
+#endif // WINDOWS_ENABLED

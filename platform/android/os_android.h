@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "audio_driver_opensl.h"
 
 #include "core/os/main_loop.h"
@@ -194,3 +196,5 @@ private:
 	static void _show_editor_game_dock();
 #endif
 };
+
+#endif // ANDROID_ENABLED

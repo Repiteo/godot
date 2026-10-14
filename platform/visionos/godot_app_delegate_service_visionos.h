@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef VISIONOS_ENABLED
+
 #import "render_mode_visionos.h"
 
 #import "drivers/apple_embedded/godot_app_delegate_service_apple_embedded.h"
@@ -72,3 +74,5 @@ typedef NS_ENUM(NSInteger, GDTVisibility) {
 @property(class, nonatomic, assign) GDTVisibility persistentSystemOverlays;
 
 @end
+
+#endif // VISIONOS_ENABLED

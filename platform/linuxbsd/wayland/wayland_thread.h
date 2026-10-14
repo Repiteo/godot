@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #ifdef WAYLAND_ENABLED
 
 #include "key_mapping_xkb.h"
@@ -1402,3 +1404,5 @@ public:
 };
 
 #endif // WAYLAND_ENABLED
+
+#endif // LINUXBSD_ENABLED

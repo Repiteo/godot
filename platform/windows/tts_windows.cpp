@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 #include "tts_windows.h"
 
 #include "tts_driver_onecore.h"
@@ -112,3 +114,5 @@ TTS_Windows::TTS_Windows() {
 TTS_Windows::~TTS_Windows() {
 	memdelete(driver);
 }
+
+#endif // WINDOWS_ENABLED

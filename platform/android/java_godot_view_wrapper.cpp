@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "java_godot_view_wrapper.h"
 
 #include "thread_jandroid.h"
@@ -116,3 +118,5 @@ GodotJavaViewWrapper::~GodotJavaViewWrapper() {
 	env->DeleteGlobalRef(_godot_view);
 	env->DeleteGlobalRef(_cls);
 }
+
+#endif // ANDROID_ENABLED

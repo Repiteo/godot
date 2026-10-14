@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#if defined(ANDROID_ENABLED) && defined(EDITOR_ENABLED)
+
 #include "editor_utils_jni.h"
 
 #ifdef TOOLS_ENABLED
@@ -119,3 +121,5 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_editor_utils_EditorUtils_orien
 #endif
 }
 }
+
+#endif // defined(ANDROID_ENABLED) && defined(EDITOR_ENABLED)

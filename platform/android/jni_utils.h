@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "thread_jandroid.h"
 
 #include "core/string/ustring.h"
@@ -104,3 +106,5 @@ void cleanup_android_class_loader();
  * @return jclass reference or null if not found.
  */
 jclass jni_find_class(JNIEnv *p_env, const char *p_class_name);
+
+#endif // ANDROID_ENABLED

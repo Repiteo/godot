@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #ifdef GLES3_ENABLED
 #ifdef EGL_ENABLED
 
@@ -82,3 +84,5 @@ public:
 
 #endif // GLES3_ENABLED
 #endif // EGL_ENABLED
+
+#endif // LINUXBSD_ENABLED

@@ -52,4 +52,4 @@ public:
 	~GLManagerANGLE_Windows() {}
 };
 
-#endif // WINDOWS_ENABLED && GLES3_ENABLED
+#endif // defined(WINDOWS_ENABLED) && defined(GLES3_ENABLED)

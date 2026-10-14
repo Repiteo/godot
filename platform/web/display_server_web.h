@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include "godot_js.h"
 
 #include "core/input/input_enums.h"
@@ -299,3 +301,5 @@ public:
 	DisplayServerWeb(const String &p_rendering_driver, DisplayServerEnums::WindowMode p_window_mode, DisplayServerEnums::VSyncMode p_vsync_mode, uint32_t p_flags, const Point2i *p_position, const Size2i &p_resolution, int p_screen, DisplayServerEnums::Context p_context, int64_t p_parent_window, Error &r_error);
 	~DisplayServerWeb();
 };
+
+#endif // WEB_ENABLED

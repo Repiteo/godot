@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #include "embedded_game_view_plugin.h"
 
 #include "embedded_process_macos.h"
@@ -186,3 +188,5 @@ GameViewPluginMacOS::GameViewPluginMacOS() {
 extern "C" GameViewPluginBase *get_game_view_plugin() {
 	return memnew(GameViewPluginMacOS);
 }
+
+#endif // MACOS_ENABLED

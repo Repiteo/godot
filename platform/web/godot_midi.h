@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include <cstdint>
 
 #ifdef __cplusplus
@@ -47,3 +49,5 @@ extern void godot_js_webmidi_close_midi_inputs();
 #ifdef __cplusplus
 }
 #endif
+
+#endif // WEB_ENABLED

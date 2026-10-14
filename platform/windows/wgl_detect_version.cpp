@@ -192,4 +192,4 @@ Dictionary detect_wgl() {
 	return gl_info;
 }
 
-#endif // WINDOWS_ENABLED && GLES3_ENABLED
+#endif // defined(WINDOWS_ENABLED) && defined(GLES3_ENABLED)

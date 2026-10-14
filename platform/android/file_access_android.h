@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "core/io/file_access.h"
 
 #include <android/asset_manager.h>
@@ -95,3 +97,5 @@ public:
 
 	~FileAccessAndroid();
 };
+
+#endif // ANDROID_ENABLED

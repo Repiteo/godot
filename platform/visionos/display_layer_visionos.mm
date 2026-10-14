@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef VISIONOS_ENABLED
+
 #import "display_layer_visionos.h"
 
 @implementation GDTMetalLayer
@@ -45,3 +47,5 @@
 }
 
 @end
+
+#endif // VISIONOS_ENABLED

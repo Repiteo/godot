@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "display_server_android.h"
 
 #include "java_godot_io_wrapper.h"
@@ -1076,3 +1078,5 @@ void DisplayServerAndroid::pip_mode_set_auto_enter_on_background(bool p_auto_ent
 	ERR_FAIL_NULL(godot_java);
 	godot_java->set_auto_enter_pip_mode_on_background(p_auto_enter_on_background);
 }
+
+#endif // ANDROID_ENABLED

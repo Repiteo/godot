@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "thread_jandroid.h"
 
 #include "core/os/thread.h"
@@ -81,3 +83,5 @@ JNIEnv *get_jni_env() {
 
 	return env;
 }
+
+#endif // ANDROID_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 #include "key_mapping_windows.h"
 
 #include "core/templates/hash_map.h"
@@ -447,3 +449,5 @@ KeyLocation KeyMappingWindows::get_location(unsigned int p_code, bool p_extended
 	}
 	return KeyLocation::UNSPECIFIED;
 }
+
+#endif // WINDOWS_ENABLED

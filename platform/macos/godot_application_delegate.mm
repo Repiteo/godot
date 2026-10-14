@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "godot_application_delegate.h"
 
 #import "display_server_macos.h"
@@ -336,3 +338,5 @@ constexpr static NSEventModifierFlags FLAGS = NSEventModifierFlagCommand | NSEve
 }
 
 @end
+
+#endif // MACOS_ENABLED

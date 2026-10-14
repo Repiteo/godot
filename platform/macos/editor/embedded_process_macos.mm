@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #include "embedded_process_macos.h"
 
 #include "../display_server_macos.h"
@@ -392,3 +394,5 @@ void LayerHost::gui_input(const Ref<InputEvent> &p_event) {
 
 LayerHost::LayerHost(EmbeddedProcessMacOS *p_process) :
 		process(p_process) {}
+
+#endif // MACOS_ENABLED

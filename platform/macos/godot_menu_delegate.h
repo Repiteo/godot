@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #import <AppKit/AppKit.h>
 #import <Foundation/Foundation.h>
 
@@ -39,3 +41,5 @@
 - (void)doNothing:(id)sender;
 
 @end
+
+#endif // MACOS_ENABLED

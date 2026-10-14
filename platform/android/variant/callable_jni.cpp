@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "callable_jni.h"
 
 #include "jni_utils.h"
@@ -126,3 +128,5 @@ Java_org_godotengine_godot_variant_Callable_releaseNativePointer(JNIEnv *p_env, 
 	memdelete(variant);
 }
 }
+
+#endif // ANDROID_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef IOS_ENABLED
+
 #import <Foundation/Foundation.h>
 
 @interface GDTDeviceMetrics : NSObject
@@ -38,3 +40,5 @@
 @property(nonatomic, class, readonly, strong) NSDictionary<NSArray *, NSNumber *> *dpiListInternal;
 
 @end
+
+#endif // IOS_ENABLED

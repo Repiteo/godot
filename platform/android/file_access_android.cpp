@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "file_access_android.h"
 
 #include "thread_jandroid.h"
@@ -187,3 +189,5 @@ void FileAccessAndroid::terminate() {
 
 	env->DeleteGlobalRef(j_asset_manager);
 }
+
+#endif // ANDROID_ENABLED

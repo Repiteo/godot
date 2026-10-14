@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "drivers/unix/net_socket_unix.h"
 
 #include <jni.h>
@@ -75,3 +77,5 @@ public:
 	NetSocketAndroid() {}
 	~NetSocketAndroid();
 };
+
+#endif // ANDROID_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "tts_android.h"
 
 #include "jni_utils.h"
@@ -304,3 +306,5 @@ void TTS_Android::stop() {
 		env->CallVoidMethod(tts, _stop_speaking);
 	}
 }
+
+#endif // ANDROID_ENABLED

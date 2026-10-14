@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 #include <windows.h>
 
 #include <shlwapi.h>
@@ -186,3 +188,5 @@ int main(int argc, char *argv[]) {
 int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine, int nCmdShow) {
 	return main(0, nullptr);
 }
+
+#endif // WINDOWS_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "godot_status_item.h"
 
 #import "display_server_macos.h"
@@ -81,3 +83,5 @@
 }
 
 @end
+
+#endif // MACOS_ENABLED

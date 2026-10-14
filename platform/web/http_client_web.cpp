@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WEB_ENABLED
+
 #include "http_client_web.h"
 
 #include "core/object/class_db.h"
@@ -281,3 +283,5 @@ HTTPClientWeb::HTTPClientWeb() {
 HTTPClientWeb::~HTTPClientWeb() {
 	close();
 }
+
+#endif // WEB_ENABLED

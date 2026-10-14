@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "servers/display/display_server_enums.h"
 
 #import <AppKit/AppKit.h>
@@ -49,3 +51,5 @@
 - (void)setAnimDuration:(NSTimeInterval)duration;
 
 @end
+
+#endif // MACOS_ENABLED

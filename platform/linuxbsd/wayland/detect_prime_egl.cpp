@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #ifdef GLES3_ENABLED
 #ifdef EGL_ENABLED
 
@@ -245,3 +247,5 @@ int DetectPrimeEGL::detect_prime(EGLenum p_platform_enum) {
 
 #endif // EGL_ENABLED
 #endif // GLES3_ENABLED
+
+#endif // LINUXBSD_ENABLED

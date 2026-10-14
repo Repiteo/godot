@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "crash_handler_macos.h"
 
 #include "os_macos.h"
@@ -245,3 +247,5 @@ void CrashHandler::initialize() {
 	signal(SIGTRAP, handle_crash);
 #endif
 }
+
+#endif // MACOS_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 #include "native_menu_windows.h"
 
 #include "display_server_windows.h"
@@ -1234,3 +1236,5 @@ void NativeMenuWindows::clear(const RID &p_rid) {
 NativeMenuWindows::NativeMenuWindows() {}
 
 NativeMenuWindows::~NativeMenuWindows() {}
+
+#endif // WINDOWS_ENABLED

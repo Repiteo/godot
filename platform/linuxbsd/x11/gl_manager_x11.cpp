@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "gl_manager_x11.h"
 
 #if defined(X11_ENABLED) && defined(GLES3_ENABLED)
@@ -426,4 +428,6 @@ GLManager_X11::~GLManager_X11() {
 	release_current();
 }
 
-#endif // X11_ENABLED && GLES3_ENABLED
+#endif // defined(X11_ENABLED) && defined(GLES3_ENABLED)
+
+#endif // LINUXBSD_ENABLED

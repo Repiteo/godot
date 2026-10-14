@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #import <AppKit/AppKit.h>
 #import <Foundation/Foundation.h>
 #import <IOKit/hidsystem/ev_keymap.h>
@@ -46,3 +48,5 @@ extern "C" GodotApplication *GodotApp;
 
 - (void)activateApplication;
 @end
+
+#endif // MACOS_ENABLED

@@ -36,4 +36,4 @@ class Dictionary;
 
 Dictionary detect_wgl();
 
-#endif // WINDOWS_ENABLED && GLES3_ENABLED
+#endif // WINDOWS_ENABLED

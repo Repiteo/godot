@@ -28,8 +28,12 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WEB_ENABLED
+
 extern int godot_web_main(int argc, char *argv[]);
 
 int main(int argc, char *argv[]) {
 	return godot_web_main(argc, argv);
 }
+
+#endif // WEB_ENABLED

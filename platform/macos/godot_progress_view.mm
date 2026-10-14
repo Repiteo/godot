@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "godot_progress_view.h"
 
 @implementation GodotProgressView
@@ -92,3 +94,5 @@
 }
 
 @end
+
+#endif // MACOS_ENABLED

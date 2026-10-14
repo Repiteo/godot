@@ -28,9 +28,9 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
-#import "gl_manager_macos_angle.h"
-
 #if defined(MACOS_ENABLED) && defined(GLES3_ENABLED)
+
+#import "gl_manager_macos_angle.h"
 
 #import <EGL/eglext_angle.h>
 
@@ -67,4 +67,4 @@ Vector<EGLint> GLManagerANGLE_MacOS::_get_platform_context_attribs() const {
 	return ret;
 }
 
-#endif // MACOS_ENABLED && GLES3_ENABLED
+#endif // defined(MACOS_ENABLED) && defined(GLES3_ENABLED)

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef VISIONOS_ENABLED
+
 #include "drivers/apple_embedded/display_server_apple_embedded.h"
 
 class GCKeyboardHandler;
@@ -61,3 +63,5 @@ protected:
 	virtual float _screen_potential_edr_headroom() const override;
 	virtual float _screen_current_edr_headroom() const override;
 };
+
+#endif // VISIONOS_ENABLED

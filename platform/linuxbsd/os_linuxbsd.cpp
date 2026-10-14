@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "os_linuxbsd.h"
 
 #include "core/io/certs_compressed.gen.h"
@@ -1379,3 +1381,5 @@ OS_LinuxBSD::~OS_LinuxBSD() {
 	}
 #endif // FONTCONFIG_ENABLED
 }
+
+#endif // LINUXBSD_ENABLED

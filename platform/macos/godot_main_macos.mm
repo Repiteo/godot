@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "godot_application.h"
 #import "os_macos.h"
 
@@ -147,3 +149,5 @@ __attribute__((visibility("default"))) int main(int argc, char **argv) {
 	godot_cleanup_profiler();
 	return exit_code;
 }
+
+#endif // MACOS_ENABLED

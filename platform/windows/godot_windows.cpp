@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 #include "os_windows.h"
 
 #include "core/profiling/profiling.h"
@@ -158,3 +160,5 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine
 	godot_hinstance = hInstance;
 	return main(0, nullptr);
 }
+
+#endif // WINDOWS_ENABLED

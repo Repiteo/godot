@@ -30,8 +30,12 @@
 
 #pragma once
 
+#ifdef VISIONOS_ENABLED
+
 #include "drivers/apple_embedded/apple_embedded.h"
 
 class visionOS : public AppleEmbedded {
 	GDCLASS(visionOS, AppleEmbedded);
 };
+
+#endif // VISIONOS_ENABLED

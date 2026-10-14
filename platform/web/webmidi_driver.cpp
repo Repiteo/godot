@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WEB_ENABLED
+
 #include "webmidi_driver.h"
 
 #include "godot_midi.h"
@@ -98,3 +100,5 @@ void MIDIDriverWebMidi::on_midi_message(int p_device_index, int p_status, const 
 void MIDIDriverWebMidi::_on_midi_message(int p_device_index, int p_status, const PackedByteArray &p_data, int p_data_len) {
 	MIDIDriver::send_event(p_device_index, p_status, p_data.ptr(), p_data_len);
 }
+
+#endif // WEB_ENABLED

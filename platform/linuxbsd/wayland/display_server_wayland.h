@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #ifdef WAYLAND_ENABLED
 
 #include "wayland/wayland_thread.h"
@@ -398,3 +400,5 @@ public:
 };
 
 #endif // WAYLAND_ENABLED
+
+#endif // LINUXBSD_ENABLED

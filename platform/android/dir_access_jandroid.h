@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "drivers/unix/dir_access_unix.h"
 
 #include <jni.h>
@@ -101,3 +103,5 @@ private:
 	void dir_close(int p_id);
 	String get_absolute_path(String p_path);
 };
+
+#endif // ANDROID_ENABLED

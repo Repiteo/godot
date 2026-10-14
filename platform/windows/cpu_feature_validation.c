@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 #include <windows.h>
 #ifdef _MSC_VER
 #include <intrin.h> // For builtin __cpuid.
@@ -78,3 +80,5 @@ extern int WINAPI ShimMainCRTStartup() {
 		return -1;
 	}
 }
+
+#endif // WINDOWS_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #ifdef VULKAN_ENABLED
 
 #include "rendering_context_driver_vulkan_wayland.h"
@@ -64,3 +66,5 @@ RenderingContextDriverVulkanWayland::~RenderingContextDriverVulkanWayland() {
 }
 
 #endif // VULKAN_ENABLED
+
+#endif // LINUXBSD_ENABLED

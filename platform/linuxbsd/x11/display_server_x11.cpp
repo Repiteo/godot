@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "display_server_x11.h"
 
 #ifdef X11_ENABLED
@@ -7672,3 +7674,5 @@ void DisplayServerX11::register_x11_driver() {
 }
 
 #endif // X11 enabled
+
+#endif // LINUXBSD_ENABLED

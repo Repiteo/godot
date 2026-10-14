@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "dir_access_macos.h"
 
 #if defined(UNIX_ENABLED)
@@ -116,3 +118,5 @@ bool DirAccessMacOS::is_bundle(const String &p_file) const {
 }
 
 #endif // UNIX_ENABLED
+
+#endif // MACOS_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "godot_plugin_jni.h"
 
 #include "api/java_class_wrapper.h"
@@ -139,3 +141,5 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_plugin_GodotPlugin_nativeEmitS
 	}
 }
 }
+
+#endif // ANDROID_ENABLED

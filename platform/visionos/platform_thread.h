@@ -30,4 +30,8 @@
 
 #pragma once
 
+#ifdef VISIONOS_ENABLED
+
 #include "drivers/apple/thread_apple.h"
+
+#endif // VISIONOS_ENABLED

@@ -32,6 +32,27 @@ CompileFlags:
 
 ---
 
+# Ensure `.h` files are treated as C++.
+
+If:
+  PathMatch: .*\.h
+CompileFlags:
+  Add: [-xc++]
+
+---
+
+# …Except for apple-related scopes; those should be treated as Objective-C++.
+
+If:
+  PathMatch:
+    - drivers/(apple|apple_embedded|coreaudio|coremidi|metal)/.*\.h
+    - platform/(ios|macos|visionos)/[^/]*.h
+
+CompileFlags:
+  Add: [-xobjective-c++]
+
+---
+
 # Stylistic rules; apply gradually to codebase.
 
 If:

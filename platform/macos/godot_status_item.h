@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "core/input/input_enums.h"
 #include "core/variant/callable.h"
 
@@ -45,3 +47,5 @@
 - (void)setCallback:(const Callable &)callback;
 
 @end
+
+#endif // MACOS_ENABLED

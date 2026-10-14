@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "display_server_macos_embedded.h"
 
 #import "embedded_debugger.h"
@@ -849,3 +851,5 @@ Error DisplayServerMacOSEmbeddedState::deserialize(const PackedByteArray &p_data
 
 	return OK;
 }
+
+#endif // MACOS_ENABLED

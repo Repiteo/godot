@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef VISIONOS_ENABLED
+
 #import "display_server_visionos.h"
 
 #import "gc_keyboard_handler.h"
@@ -115,3 +117,5 @@ float DisplayServerVisionOS::_screen_current_edr_headroom() const {
 	// See https://developer.apple.com/videos/play/wwdc2023/10089?time=603
 	return 2.0f;
 }
+
+#endif // VISIONOS_ENABLED

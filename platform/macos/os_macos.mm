@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "os_macos.h"
 
 #import "dir_access_macos.h"
@@ -1341,3 +1343,5 @@ OS_MacOS_Embedded::OS_MacOS_Embedded(const char *p_execpath, int p_argc, char **
 }
 
 #endif
+
+#endif // MACOS_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef VISIONOS_ENABLED
+
 #import "drivers/apple_embedded/godot_renderer.h"
 
 #import "modules/visionos_xr/visionos_definitions.h"
@@ -52,3 +54,5 @@
 - (void)onSpatialEvent:(SpatialEventObjC *)event;
 
 @end
+
+#endif // VISIONOS_ENABLED

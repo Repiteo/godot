@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "godot_application.h"
 
 #import "display_server_macos.h"
@@ -212,3 +214,5 @@ GodotApplication *GodotApp = nil;
 #endif
 
 @end
+
+#endif // MACOS_ENABLED

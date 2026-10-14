@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "crash_handler_linuxbsd.h"
 
 #include "core/config/project_settings.h"
@@ -406,3 +408,5 @@ void CrashHandler::initialize() {
 	signal(SIGILL, handle_crash);
 #endif
 }
+
+#endif // LINUXBSD_ENABLED

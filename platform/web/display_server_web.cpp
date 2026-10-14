@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WEB_ENABLED
+
 #include "display_server_web.h"
 
 #include "dom_keys.inc"
@@ -1520,3 +1522,5 @@ void DisplayServerWeb::swap_buffers() {
 	}
 #endif
 }
+
+#endif // WEB_ENABLED

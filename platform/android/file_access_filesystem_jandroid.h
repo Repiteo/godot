@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "core/io/file_access.h"
 
 #include <jni.h>
@@ -109,3 +111,5 @@ public:
 	FileAccessFilesystemJAndroid();
 	~FileAccessFilesystemJAndroid();
 };
+
+#endif // ANDROID_ENABLED

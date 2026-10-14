@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "os_linuxbsd.h"
 
 #include "core/profiling/profiling.h"
@@ -135,3 +137,5 @@ int main(int argc, char *argv[]) {
 	godot_cleanup_profiler();
 	return os.get_exit_code();
 }
+
+#endif // LINUXBSD_ENABLED

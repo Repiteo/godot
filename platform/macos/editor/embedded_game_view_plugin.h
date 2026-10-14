@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "editor/run/game_view_plugin.h"
 
 class EmbeddedProcessMacOS;
@@ -75,3 +77,5 @@ public:
 };
 
 extern "C" void register_game_view_plugin();
+
+#endif // MACOS_ENABLED

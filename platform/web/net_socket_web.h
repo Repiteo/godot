@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include "core/io/net_socket.h"
 
 #include <sys/socket.h>
@@ -71,3 +73,5 @@ public:
 	virtual Error join_multicast_group(const IPAddress &p_multi_address, const String &p_if_name) override { return ERR_UNAVAILABLE; }
 	virtual Error leave_multicast_group(const IPAddress &p_multi_address, const String &p_if_name) override { return ERR_UNAVAILABLE; }
 };
+
+#endif // WEB_ENABLED

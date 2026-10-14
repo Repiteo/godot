@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include "display_server_windows.h"
 
 #include <shlobj.h>
@@ -66,3 +68,5 @@ public:
 };
 
 GODOT_GCC_WARNING_POP
+
+#endif // WINDOWS_ENABLED

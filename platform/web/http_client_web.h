@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include "core/io/http_client.h"
 
 #ifdef __cplusplus
@@ -103,3 +105,5 @@ public:
 	HTTPClientWeb();
 	~HTTPClientWeb();
 };
+
+#endif // WEB_ENABLED

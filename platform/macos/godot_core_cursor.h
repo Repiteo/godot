@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #import <AppKit/AppKit.h>
 #import <Foundation/Foundation.h>
 
@@ -43,3 +45,5 @@ constexpr int32_t GDCoreCursorWindowMove = 39;
 - (id)initWithType:(int32_t)type;
 
 @end
+
+#endif // MACOS_ENABLED

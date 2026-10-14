@@ -30,6 +30,8 @@
 
 #pragma once
 
+#if defined(ANDROID_ENABLED) && defined(EDITOR_ENABLED)
+
 #include <jni.h>
 
 extern "C" {
@@ -49,3 +51,5 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_editor_utils_GameMenuUtils_set
 JNIEXPORT void JNICALL Java_org_godotengine_godot_editor_utils_GameMenuUtils_resetTimeScale(JNIEnv *env, jclass clazz);
 JNIEXPORT void JNICALL Java_org_godotengine_godot_editor_utils_GameMenuUtils_setTimeScale(JNIEnv *env, jclass clazz, jdouble scale);
 }
+
+#endif // defined(ANDROID_ENABLED) && defined(EDITOR_ENABLED)

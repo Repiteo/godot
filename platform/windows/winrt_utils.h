@@ -30,7 +30,9 @@
 
 #pragma once
 
-#include "winrt_defines.h"
+#ifdef WINDOWS_ENABLED
+
+#include "winrt_defines.h" // IWYU pragma: export.
 
 #include "core/typedefs.h"
 #include "core/variant/callable.h"
@@ -66,3 +68,5 @@ public:
 	static DisplayServerEnums::NotificationID send_toast_notification(const String &p_title, const String &p_text, const Ref<Texture2D> &p_image, const Callable &p_callback);
 	static void hide_toast_notification(DisplayServerEnums::NotificationID p_id);
 };
+
+#endif // WINDOWS_ENABLED

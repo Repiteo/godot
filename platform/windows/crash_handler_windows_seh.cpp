@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#if defined(WINDOWS_ENABLED) && defined(_MSC_VER)
+
 #include "crash_handler_windows.h"
 
 #include "core/config/project_settings.h"
@@ -277,3 +279,5 @@ void CrashHandler::disable() {
 
 void CrashHandler::initialize() {
 }
+
+#endif // defined(WINDOWS_ENABLED) && defined(_MSC_VER)

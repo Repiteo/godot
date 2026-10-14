@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "core/io/image.h"
 #include "core/object/ref_counted.h"
 #include "core/os/keyboard.h"
@@ -66,3 +68,5 @@ enum GlobalMenuCheckType {
 }
 
 @end
+
+#endif // MACOS_ENABLED

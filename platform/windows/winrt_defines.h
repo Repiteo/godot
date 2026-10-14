@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include "core/object/ref_counted.h"
 #include "core/typedefs.h"
 
@@ -803,3 +805,5 @@ __CRT_UUID_DECL(ROTypedEventHandler_ToastNotification_ToastFailedEventArgs, 0x95
 
 GODOT_GCC_WARNING_POP
 GODOT_CLANG_WARNING_POP
+
+#endif // WINDOWS_ENABLED

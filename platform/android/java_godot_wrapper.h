@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "java_godot_view_wrapper.h"
 
 #include "core/math/color.h"
@@ -175,3 +177,5 @@ public:
 	void set_pip_mode_aspect_ratio(int p_numerator, int p_denominator);
 	void set_auto_enter_pip_mode_on_background(bool p_auto_enter_on_background);
 };
+
+#endif // ANDROID_ENABLED

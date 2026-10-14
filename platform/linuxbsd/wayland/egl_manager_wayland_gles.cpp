@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "egl_manager_wayland_gles.h"
 
 #ifdef WAYLAND_ENABLED
@@ -62,3 +64,5 @@ Vector<EGLint> EGLManagerWaylandGLES::_get_platform_context_attribs() const {
 #endif // GLES3_ENABLED
 #endif // EGL_ENABLED
 #endif // WAYLAND_ENABLED
+
+#endif // LINUXBSD_ENABLED

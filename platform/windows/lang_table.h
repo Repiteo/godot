@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include <windef.h>
 
 struct _WinLocale {
@@ -188,3 +190,5 @@ static const _WinLocale _win_locales[] = {
 	{ "zh_TW", LANG_CHINESE, SUBLANG_CHINESE_TRADITIONAL },
 	{ nullptr, 0, 0 },
 };
+
+#endif // WINDOWS_ENABLED

@@ -234,6 +234,8 @@ GODOT_CLANG_WARNING_POP
 /* WinRTUtils                                                             */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 ComPtr<RODispatcherQueueController> queue_ctrl;
 void *mta_cookie = nullptr;
 bool api_initialized = false;
@@ -625,3 +627,5 @@ void WinRTUtils::hide_toast_notification(DisplayServerEnums::NotificationID p_id
 
 	notifier->Hide(nd->nt.Get());
 }
+
+#endif // WINDOWS_ENABLED

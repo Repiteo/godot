@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #include "core/object/object.h"
 #include "core/os/thread.h"
 #include "core/os/thread_safe.h"
@@ -92,3 +94,5 @@ public:
 	TTS_Linux();
 	~TTS_Linux();
 };
+
+#endif // LINUXBSD_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "crash_handler_macos.h"
 
 #include "core/input/input_event.h"
@@ -225,3 +227,5 @@ public:
 };
 
 #endif
+
+#endif // MACOS_ENABLED

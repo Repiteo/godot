@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #ifdef __linux__
 #include <alloca.h>
 #endif
@@ -45,3 +47,5 @@
 #define PTHREAD_BSD_SET_NAME
 #endif
 #endif
+
+#endif // LINUXBSD_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "core/input/input_enums.h"
 #include "core/typedefs.h"
 #include "servers/display/display_server_enums.h"
@@ -81,3 +83,5 @@ GODOT_CLANG_WARNING_PUSH_AND_IGNORE("-Wdeprecated-declarations") // OpenGL is de
 @end
 
 GODOT_CLANG_WARNING_POP
+
+#endif // MACOS_ENABLED

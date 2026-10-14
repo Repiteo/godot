@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WEB_ENABLED
+
 #include "display_server_web.h"
 #include "godot_js.h"
 #include "os_web.h"
@@ -180,3 +182,5 @@ extern EMSCRIPTEN_KEEPALIVE int godot_web_main(int argc, char *argv[]) {
 
 	return os->get_exit_code();
 }
+
+#endif // WEB_ENABLED

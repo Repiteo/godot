@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "java_godot_lib_jni.h"
 
 #include "android_input_handler.h"
@@ -827,3 +829,5 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_GodotLib_onPictureInPictureMod
 	}
 }
 }
+
+#endif // ANDROID_ENABLED

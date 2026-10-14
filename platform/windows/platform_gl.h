@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #ifndef GL_API_ENABLED
 #define GL_API_ENABLED // Allow using desktop GL.
 #endif
@@ -45,3 +47,5 @@
 #endif
 
 #include <thirdparty/glad/glad/gl.h> // IWYU pragma: export.
+
+#endif // WINDOWS_ENABLED

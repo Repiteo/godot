@@ -28,9 +28,9 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
-#include "gl_manager_windows_angle.h"
-
 #if defined(WINDOWS_ENABLED) && defined(GLES3_ENABLED)
+
+#include "gl_manager_windows_angle.h"
 
 #include <EGL/eglext_angle.h>
 
@@ -69,4 +69,4 @@ void GLManagerANGLE_Windows::window_resize(DisplayServerEnums::WindowID p_window
 	eglWaitNative(EGL_CORE_NATIVE_ENGINE);
 }
 
-#endif // WINDOWS_ENABLED && GLES3_ENABLED
+#endif // defined(WINDOWS_ENABLED) && defined(GLES3_ENABLED)

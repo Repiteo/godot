@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include <GLES3/gl3.h>
 #include <webgl/webgl2.h>
 
@@ -52,3 +54,5 @@ void godot_webgl2_glGetBufferSubData(GLenum target, GLintptr offset, GLsizeiptr 
 #ifdef __cplusplus
 }
 #endif
+
+#endif // WEB_ENABLED

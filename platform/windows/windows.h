@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #ifndef WIN32_LEAN_AND_MEAN
 #define WIN32_LEAN_AND_MEAN
 #endif
@@ -52,3 +54,5 @@
 #undef MessageBox // winuser.h
 #undef CONNECT_DEFERRED // winnetwk.h
 #undef MONO_FONT // wingdi.h
+
+#endif // WINDOWS_ENABLED

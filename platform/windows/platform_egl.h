@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #if defined(ANGLE_ENABLED) && defined(EGL_STATIC)
 #define KHRONOS_STATIC 1
 #undef KHRONOS_APICALL
@@ -40,3 +42,5 @@
 // IWYU pragma: end_exports.
 #undef KHRONOS_STATIC
 #endif
+
+#endif // WINDOWS_ENABLED

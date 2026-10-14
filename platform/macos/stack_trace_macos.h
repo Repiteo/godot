@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "core/os/os.h"
 
 #include <dlfcn.h>
@@ -83,3 +85,5 @@ static Vector<String> symbolize_with_atos(const String &p_exec_path, const void 
 }
 
 } // namespace StackTraceMacOS
+
+#endif // MACOS_ENABLED

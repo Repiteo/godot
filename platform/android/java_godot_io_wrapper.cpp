@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "java_godot_io_wrapper.h"
 
 #include "jni_utils.h"
@@ -314,3 +316,5 @@ int GodotIOJavaWrapper::get_vk_height() {
 void GodotIOJavaWrapper::set_vk_height(int p_height) {
 	virtual_keyboard_height.set(p_height);
 }
+
+#endif // ANDROID_ENABLED

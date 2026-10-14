@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "servers/display/display_server_enums.h"
 
 #import <AppKit/AppKit.h>
@@ -44,3 +46,5 @@ class DisplayServerMacOS;
 - (instancetype)initWithDisplayServer:(DisplayServerMacOS *)p_ds;
 
 @end
+
+#endif // MACOS_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #if defined(X11_ENABLED) && defined(GLES3_ENABLED)
 
 #include "drivers/egl/egl_manager.h"
@@ -50,4 +52,6 @@ public:
 	~GLManagerEGL_X11() {}
 };
 
-#endif // X11_ENABLED && GLES3_ENABLED
+#endif // defined(X11_ENABLED) && defined(GLES3_ENABLED)
+
+#endif // LINUXBSD_ENABLED

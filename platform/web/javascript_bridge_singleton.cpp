@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WEB_ENABLED
+
 #include "api/javascript_bridge_singleton.h"
 
 #include "os_web.h"
@@ -411,3 +413,5 @@ Error JavaScriptBridge::pwa_update() {
 void JavaScriptBridge::force_fs_sync() {
 	OS_Web::get_singleton()->force_fs_sync();
 }
+
+#endif // WEB_ENABLED

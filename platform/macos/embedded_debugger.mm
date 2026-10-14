@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #include "embedded_debugger.h"
 
 #include "display_server_macos_embedded.h"
@@ -196,3 +198,5 @@ Error EmbeddedDebugger::parse_message(void *p_user, const String &p_msg, const A
 	}
 }
 #endif
+
+#endif // MACOS_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "wayland_thread.h"
 
 #ifdef WAYLAND_ENABLED
@@ -6410,3 +6412,5 @@ void WaylandThread::destroy() {
 }
 
 #endif // WAYLAND_ENABLED
+
+#endif // LINUXBSD_ENABLED

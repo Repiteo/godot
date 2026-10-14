@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef VISIONOS_ENABLED
+
 #import "godot_compositor_services_renderer.h"
 
 #import "godot_swift_module-Swift.gen.h"
@@ -198,3 +200,5 @@ inline Transform3D convert(simd_double4x4 p_v) {
 @end
 
 #endif
+
+#endif // VISIONOS_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include "audio_driver_web.h"
 #include "godot_js.h"
 #include "webmidi_driver.h"
@@ -121,3 +123,5 @@ public:
 
 	OS_Web();
 };
+
+#endif // WEB_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "core/os/mutex.h"
 #include "servers/audio/audio_driver.h"
 
@@ -106,3 +108,5 @@ public:
 
 	AudioDriverOpenSL();
 };
+
+#endif // ANDROID_ENABLED

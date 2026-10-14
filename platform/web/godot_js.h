@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #define WASM_EXPORT __attribute__((visibility("default")))
 
 #include <cstdint>
@@ -140,3 +142,5 @@ extern void godot_js_display_vk_hide();
 #ifdef __cplusplus
 }
 #endif
+
+#endif // WEB_ENABLED

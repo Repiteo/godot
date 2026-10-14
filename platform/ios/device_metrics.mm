@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef IOS_ENABLED
+
 #import "device_metrics.h"
 
 @implementation GDTDeviceMetrics
@@ -244,3 +246,5 @@
 }
 
 @end
+
+#endif // IOS_ENABLED

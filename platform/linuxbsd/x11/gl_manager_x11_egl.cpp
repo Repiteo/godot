@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "gl_manager_x11_egl.h"
 
 #if defined(X11_ENABLED) && defined(GLES3_ENABLED)
@@ -57,4 +59,6 @@ Vector<EGLint> GLManagerEGL_X11::_get_platform_context_attribs() const {
 	return ret;
 }
 
-#endif // X11_ENABLED && GLES3_ENABLED
+#endif // defined(X11_ENABLED) && defined(GLES3_ENABLED)
+
+#endif // LINUXBSD_ENABLED

@@ -30,8 +30,12 @@
 
 #pragma once
 
+#ifdef IOS_ENABLED
+
 #include "drivers/apple_embedded/godot_app_delegate_apple_embedded.h"
 
 @interface GDTAppDelegateIOS : GDTAppDelegate
 
 @end
+
+#endif // IOS_ENABLED

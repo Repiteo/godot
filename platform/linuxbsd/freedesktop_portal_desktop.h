@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #ifdef DBUS_ENABLED
 
 #include "core/object/object.h"
@@ -164,3 +166,5 @@ public:
 };
 
 #endif // DBUS_ENABLED
+
+#endif // LINUXBSD_ENABLED

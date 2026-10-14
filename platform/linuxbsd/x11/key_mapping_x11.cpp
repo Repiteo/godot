@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "key_mapping_x11.h"
 
 void KeyMappingX11::initialize() {
@@ -1244,3 +1246,5 @@ KeyLocation KeyMappingX11::get_location(unsigned int p_code) {
 	}
 	return KeyLocation::UNSPECIFIED;
 }
+
+#endif // LINUXBSD_ENABLED

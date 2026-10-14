@@ -68,4 +68,4 @@ RenderingContextDriver::SurfaceID RenderingContextDriverVulkanWindows::surface_c
 	return SurfaceID(surface);
 }
 
-#endif // WINDOWS_ENABLED && VULKAN_ENABLED
+#endif // defined(WINDOWS_ENABLED) && defined(VULKAN_ENABLED)

@@ -30,4 +30,8 @@
 
 #pragma once
 
+#ifdef IOS_ENABLED
+
 #import "drivers/apple_embedded/platform_config.h"
+
+#endif // IOS_ENABLED

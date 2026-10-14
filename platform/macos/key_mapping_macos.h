@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "core/os/keyboard.h"
 
 class KeyMappingMacOS {
@@ -50,3 +52,5 @@ public:
 	static String keycode_get_native_string(Key p_keycode);
 	static unsigned int keycode_get_native_mask(Key p_keycode);
 };
+
+#endif // MACOS_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #if defined(X11_ENABLED) && defined(GLES3_ENABLED)
 
 class DetectPrimeX11 {
@@ -57,4 +59,6 @@ public:
 	static int detect_prime();
 };
 
-#endif // X11_ENABLED && GLES3_ENABLED
+#endif // defined(X11_ENABLED) && defined(GLES3_ENABLED)
+
+#endif // LINUXBSD_ENABLED

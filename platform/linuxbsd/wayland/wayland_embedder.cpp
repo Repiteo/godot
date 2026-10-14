@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "wayland_embedder.h"
 
 #ifdef WAYLAND_ENABLED
@@ -3392,3 +3394,5 @@ WaylandEmbedder::~WaylandEmbedder() {
 #endif // TOOLS_ENABLED
 
 #endif // WAYLAND_ENABLED
+
+#endif // LINUXBSD_ENABLED

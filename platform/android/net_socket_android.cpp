@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "net_socket_android.h"
 
 #include "thread_jandroid.h"
@@ -134,3 +136,5 @@ Error NetSocketAndroid::leave_multicast_group(const IPAddress &p_multi_address, 
 
 	return OK;
 }
+
+#endif // ANDROID_ENABLED

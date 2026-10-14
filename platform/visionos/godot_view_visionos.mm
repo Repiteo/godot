@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef VISIONOS_ENABLED
+
 #include "godot_view_visionos.h"
 
 #include "display_layer_visionos.h"
@@ -80,3 +82,5 @@ GDTView *GDTViewCreate() {
 	view.preferredFrameRate = 90;
 	return view;
 }
+
+#endif // VISIONOS_ENABLED

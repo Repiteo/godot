@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 #include "display_server_windows.h"
 
 #include "drop_target_windows.h"
@@ -41,7 +43,6 @@
 #include "core/config/engine.h"
 #include "core/config/project_settings.h"
 #include "core/input/input.h"
-#include "core/io/dir_access.h"
 #include "core/io/file_access.h"
 #include "core/io/marshalls.h"
 #include "core/io/xml_parser.h"
@@ -63,6 +64,9 @@
 #include "drivers/sdl/joypad_sdl.h"
 #endif
 
+#if defined(RD_ENABLED)
+#include "servers/rendering/renderer_rd/renderer_compositor_rd.h"
+#endif
 #if defined(VULKAN_ENABLED)
 #include "rendering_context_driver_vulkan_windows.h"
 #endif
@@ -8775,3 +8779,5 @@ DisplayServerWindows::~DisplayServerWindows() {
 
 	OleUninitialize();
 }
+
+#endif // WINDOWS_ENABLED

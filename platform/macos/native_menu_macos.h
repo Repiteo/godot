@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "core/templates/hash_map.h"
 #include "core/templates/rid_owner.h"
 #include "servers/display/native_menu.h"
@@ -167,3 +169,5 @@ public:
 	NativeMenuMacOS();
 	~NativeMenuMacOS();
 };
+
+#endif // MACOS_ENABLED

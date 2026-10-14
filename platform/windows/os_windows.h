@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include "crash_handler_windows.h"
 
 #include "core/input/input_event.h"
@@ -281,3 +283,5 @@ public:
 	OS_Windows(HINSTANCE _hInstance);
 	~OS_Windows();
 };
+
+#endif // WINDOWS_ENABLED

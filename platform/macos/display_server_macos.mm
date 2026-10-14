@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "display_server_macos.h"
 
 #import "godot_application.h"
@@ -4136,3 +4138,5 @@ DisplayServerMacOS::~DisplayServerMacOS() {
 
 	cursors_cache.clear();
 }
+
+#endif // MACOS_ENABLED

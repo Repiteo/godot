@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #import <AppKit/AppKit.h>
 #import <Foundation/Foundation.h>
 
@@ -50,3 +52,5 @@
 - (NSPoint)getOffset;
 
 @end
+
+#endif // MACOS_ENABLED

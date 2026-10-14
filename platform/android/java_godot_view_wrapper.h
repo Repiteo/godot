@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "core/math/vector2.h"
 
 #include <android/log.h>
@@ -63,3 +65,5 @@ public:
 
 	~GodotJavaViewWrapper();
 };
+
+#endif // ANDROID_ENABLED

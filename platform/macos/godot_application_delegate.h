@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #import <AppKit/AppKit.h>
 #import <Foundation/Foundation.h>
 
@@ -44,3 +46,5 @@ class OS_MacOS_NSApp;
 - (bool)getReduceTransparency;
 - (bool)getVoiceOver;
 @end
+
+#endif // MACOS_ENABLED

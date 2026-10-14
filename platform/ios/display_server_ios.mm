@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef IOS_ENABLED
+
 #import "display_server_ios.h"
 
 #import "device_metrics.h"
@@ -157,3 +159,5 @@ float DisplayServerIOS::_screen_current_edr_headroom() const {
 	}
 	return 1.0f;
 }
+
+#endif // IOS_ENABLED

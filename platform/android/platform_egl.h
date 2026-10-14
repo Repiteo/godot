@@ -30,7 +30,11 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 // IWYU pragma: begin_exports.
 #include <EGL/egl.h>
 #include <EGL/eglext.h>
 // IWYU pragma: end_exports.
+
+#endif // ANDROID_ENABLED

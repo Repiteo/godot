@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #if defined(UNIX_ENABLED)
 
 #include "drivers/unix/dir_access_unix.h"
@@ -57,3 +59,5 @@ protected:
 };
 
 #endif // UNIX ENABLED
+
+#endif // MACOS_ENABLED

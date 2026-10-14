@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "display_server_macos_base.h"
 
 #import <AppKit/AppKit.h>
@@ -43,3 +45,5 @@
 - (void)setValue:(float)value;
 - (void)setState:(DisplayServerEnums::ProgressState)state;
 @end
+
+#endif // MACOS_ENABLED

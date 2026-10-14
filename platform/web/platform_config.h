@@ -30,4 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include <alloca.h>
+
+#endif // WEB_ENABLED

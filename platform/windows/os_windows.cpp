@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 #include "os_windows.h"
 
 #include "display_server_windows.h"
@@ -2999,3 +3001,5 @@ OS_Windows::~OS_Windows() {
 	WinRTUtils::cleanup();
 	CoUninitialize();
 }
+
+#endif // WINDOWS_ENABLED

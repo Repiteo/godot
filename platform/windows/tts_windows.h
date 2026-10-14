@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include "core/string/ustring.h"
 #include "core/variant/array.h"
 
@@ -59,3 +61,5 @@ public:
 	TTS_Windows();
 	~TTS_Windows();
 };
+
+#endif // WINDOWS_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef IOS_ENABLED
+
 #include "drivers/apple_embedded/display_layer_apple_embedded.h"
 
 #if defined(GLES3_ENABLED)
@@ -56,3 +58,5 @@ API_DEPRECATED("OpenGLES is deprecated", ios(2.0, 12.0))
 
 @end
 #endif
+
+#endif // IOS_ENABLED

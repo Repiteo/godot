@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #include "core/object/class_db.h"
 #include "core/os/process_id.h"
 #include "editor/run/embedded_process.h"
@@ -138,3 +140,5 @@ public:
 	EmbeddedProcessMacOS();
 	~EmbeddedProcessMacOS() override;
 };
+
+#endif // MACOS_ENABLED

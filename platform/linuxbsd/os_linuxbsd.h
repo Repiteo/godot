@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #include "crash_handler_linuxbsd.h"
 
 #include "core/input/input_event.h"
@@ -143,3 +145,5 @@ public:
 	OS_LinuxBSD();
 	~OS_LinuxBSD();
 };
+
+#endif // LINUXBSD_ENABLED

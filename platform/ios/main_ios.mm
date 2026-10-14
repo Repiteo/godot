@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef IOS_ENABLED
+
 #import "os_ios.h"
 
 #include "core/profiling/profiling.h"
@@ -78,3 +80,5 @@ void apple_embedded_finish() {
 	godot_cleanup_profiler();
 	delete os;
 }
+
+#endif // IOS_ENABLED

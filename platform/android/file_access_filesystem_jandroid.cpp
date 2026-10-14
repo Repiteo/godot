@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "file_access_filesystem_jandroid.h"
 
 #include "thread_jandroid.h"
@@ -392,3 +394,5 @@ FileAccessFilesystemJAndroid::~FileAccessFilesystemJAndroid() {
 		_close();
 	}
 }
+
+#endif // ANDROID_ENABLED

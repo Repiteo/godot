@@ -28,9 +28,9 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
-#import "gl_manager_macos_legacy.h"
-
 #if defined(MACOS_ENABLED) && defined(GLES3_ENABLED)
+
+#import "gl_manager_macos_legacy.h"
 
 #include "core/os/os.h"
 
@@ -208,4 +208,4 @@ GLManagerLegacy_MacOS::~GLManagerLegacy_MacOS() {
 
 GODOT_CLANG_WARNING_POP
 
-#endif // MACOS_ENABLED && GLES3_ENABLED
+#endif // defined(MACOS_ENABLED) && defined(GLES3_ENABLED)

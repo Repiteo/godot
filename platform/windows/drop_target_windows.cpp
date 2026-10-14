@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 #include "drop_target_windows.h"
 
 #include "core/io/dir_access.h"
@@ -374,3 +376,5 @@ HRESULT STDMETHODCALLTYPE DropTargetWindows::Drop(IDataObject *pDataObj, DWORD g
 	*pdwEffect = DROPEFFECT_COPY;
 	return S_OK;
 }
+
+#endif // WINDOWS_ENABLED

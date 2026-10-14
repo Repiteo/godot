@@ -144,6 +144,8 @@ GODOT_CLANG_WARNING_POP
 /* TTSDriverOneCore                                                       */
 /**************************************************************************/
 
+#ifdef WINDOWS_ENABLED
+
 TTSDriverOneCore *TTSDriverOneCore::singleton = nullptr;
 
 void TTSDriverOneCore::_speech_index_mark(int p_msg_id, int p_index_mark) {
@@ -483,3 +485,5 @@ TTSDriverOneCore::~TTSDriverOneCore() {
 	_dispose_current(false, true);
 	singleton = nullptr;
 }
+
+#endif // WINDOWS_ENABLED

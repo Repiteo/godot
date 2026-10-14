@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef IOS_ENABLED
+
 #import "godot_view_ios.h"
 
 #import "display_layer_ios.h"
@@ -94,3 +96,5 @@ GDTView *GDTViewCreate() {
 	}
 	return view;
 }
+
+#endif // IOS_ENABLED

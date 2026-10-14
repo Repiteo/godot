@@ -30,5 +30,9 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include <alloca.h>
 #include <malloc.h>
+
+#endif // ANDROID_ENABLED

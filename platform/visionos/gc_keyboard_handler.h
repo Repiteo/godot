@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef VISIONOS_ENABLED
+
 #ifdef __OBJC__
 #import <Foundation/Foundation.h>
 #endif
@@ -56,3 +58,5 @@ private:
 	void setup_keyboard_handler();
 	void remove_keyboard_handler();
 };
+
+#endif // VISIONOS_ENABLED

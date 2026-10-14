@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include "core/os/keyboard.h"
 
 #include <windows.h>
@@ -48,3 +50,5 @@ public:
 	static bool is_extended_key(unsigned int p_code);
 	static KeyLocation get_location(unsigned int p_code, bool p_extended);
 };
+
+#endif // WINDOWS_ENABLED

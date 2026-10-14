@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include "godot_js.h"
 
 #include "core/os/mutex.h"
@@ -189,3 +191,5 @@ public:
 
 	AudioDriverScriptProcessor() { singleton = this; }
 };
+
+#endif // WEB_ENABLED

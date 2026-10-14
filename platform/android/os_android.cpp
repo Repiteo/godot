@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "os_android.h"
 
 #include "dir_access_jandroid.h"
@@ -1019,3 +1021,5 @@ void OS_Android::load_platform_gdextensions() const {
 
 OS_Android::~OS_Android() {
 }
+
+#endif // ANDROID_ENABLED

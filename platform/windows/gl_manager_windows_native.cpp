@@ -28,9 +28,9 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
-#include "gl_manager_windows_native.h"
-
 #if defined(WINDOWS_ENABLED) && defined(GLES3_ENABLED)
+
+#include "gl_manager_windows_native.h"
 
 #include "core/config/project_settings.h"
 #include "core/os/os.h"
@@ -556,4 +556,4 @@ GLManagerNative_Windows::~GLManagerNative_Windows() {
 	release_current();
 }
 
-#endif // WINDOWS_ENABLED && GLES3_ENABLED
+#endif // defined(WINDOWS_ENABLED) && defined(GLES3_ENABLED)

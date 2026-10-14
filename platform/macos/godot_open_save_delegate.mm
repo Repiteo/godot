@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "godot_open_save_delegate.h"
 
 @implementation GodotOpenSaveDelegate
@@ -338,3 +340,5 @@
 }
 
 @end
+
+#endif // MACOS_ENABLED

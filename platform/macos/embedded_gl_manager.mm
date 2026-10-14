@@ -28,9 +28,9 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
-#import "embedded_gl_manager.h"
-
 #if defined(MACOS_ENABLED) && defined(GLES3_ENABLED)
+
+#import "embedded_gl_manager.h"
 
 #import "drivers/gles3/storage/texture_storage.h"
 
@@ -332,4 +332,4 @@ GLManagerEmbedded::~GLManagerEmbedded() {
 
 GODOT_CLANG_WARNING_POP
 
-#endif // MACOS_ENABLED && GLES3_ENABLED
+#endif // defined(MACOS_ENABLED) && defined(GLES3_ENABLED)

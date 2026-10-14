@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include "core/io/ip.h"
 
 class IPWeb : public IP {
@@ -49,3 +51,5 @@ public:
 		_create = _create_web;
 	}
 };
+
+#endif // WEB_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef VISIONOS_ENABLED
+
 class RenderModeVisionOS {
 public:
 	enum Mode {
@@ -43,3 +45,5 @@ public:
 private:
 	RenderModeVisionOS() = delete;
 };
+
+#endif // VISIONOS_ENABLED

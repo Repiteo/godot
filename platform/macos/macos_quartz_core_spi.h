@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 // Copyright 2014 The Chromium Authors. All rights reserved.
 //
 // Redistribution and use in source and binary forms, with or without
@@ -92,3 +94,5 @@ typedef uint32_t CGSConnectionID;
 extern "C" CGSConnectionID CGSMainConnectionID(void);
 
 extern "C" NSString *const kCAContextCIFilterBehavior;
+
+#endif // MACOS_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "freedesktop_screensaver.h"
 
 #ifdef DBUS_ENABLED
@@ -134,3 +136,5 @@ FreeDesktopScreenSaver::FreeDesktopScreenSaver() {
 }
 
 #endif // DBUS_ENABLED
+
+#endif // LINUXBSD_ENABLED

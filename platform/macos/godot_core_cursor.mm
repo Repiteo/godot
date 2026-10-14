@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "godot_core_cursor.h"
 
 @implementation GodotCoreCursor
@@ -41,3 +43,5 @@
 }
 
 @end
+
+#endif // MACOS_ENABLED

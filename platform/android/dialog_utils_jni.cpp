@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "dialog_utils_jni.h"
 
 #include "display_server_android.h"
@@ -50,3 +52,5 @@ JNIEXPORT void JNICALL Java_org_godotengine_godot_utils_DialogUtils_inputDialogC
 	}
 }
 }
+
+#endif // ANDROID_ENABLED

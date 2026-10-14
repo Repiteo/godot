@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "core/os/thread.h"
 #include "core/string/ustring.h"
 #include "core/templates/hash_map.h"
@@ -80,3 +82,5 @@ public:
 	static void resume();
 	static void stop();
 };
+
+#endif // ANDROID_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include "core/io/image.h"
 #include "core/templates/hash_map.h"
 #include "core/templates/rid_owner.h"
@@ -152,3 +154,5 @@ public:
 	NativeMenuWindows();
 	~NativeMenuWindows();
 };
+
+#endif // WINDOWS_ENABLED

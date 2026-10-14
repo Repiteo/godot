@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WEB_ENABLED
+
 #include "os_web.h"
 
 #include "api/javascript_bridge_singleton.h"
@@ -349,3 +351,5 @@ OS_Web::OS_Web() {
 	FileAccessUnix::close_notification_func = file_access_close_callback;
 	DirAccessUnix::remove_notification_func = dir_access_remove_callback;
 }
+
+#endif // WEB_ENABLED

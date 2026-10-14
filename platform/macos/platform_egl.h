@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 #if defined(ANGLE_ENABLED) && defined(EGL_STATIC)
 #define KHRONOS_STATIC 1
 // IWYU pragma: begin_exports.
@@ -38,3 +40,5 @@
 // IWYU pragma: end_exports.
 #undef KHRONOS_STATIC
 #endif
+
+#endif // MACOS_ENABLED

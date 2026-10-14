@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef MACOS_ENABLED
+
 class CrashHandler {
 	bool disabled;
 
@@ -42,3 +44,5 @@ public:
 	CrashHandler();
 	~CrashHandler();
 };
+
+#endif // MACOS_ENABLED

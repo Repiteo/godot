@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef WEB_ENABLED
+
 #include "core/os/keyboard.h"
 
 // See https://w3c.github.io/uievents-code/#code-value-tables
@@ -244,3 +246,5 @@ KeyLocation dom_code2godot_key_location(EM_UTF8 const p_code[32]) {
 	return KeyLocation::UNSPECIFIED;
 #undef DOM2GODOT
 }
+
+#endif // WEB_ENABLED

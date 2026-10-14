@@ -62,4 +62,4 @@ public:
 	~GLManagerANGLE_MacOS() {}
 };
 
-#endif // MACOS_ENABLED && GLES3_ENABLED
+#endif // defined(MACOS_ENABLED) && defined(GLES3_ENABLED)

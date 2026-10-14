@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #ifndef GLES_API_ENABLED
 #define GLES_API_ENABLED // Allow using GLES.
 #endif
@@ -38,3 +40,5 @@
 #include <GLES3/gl3.h>
 #include <GLES3/gl3ext.h>
 // IWYU pragma: end_exports.
+
+#endif // ANDROID_ENABLED

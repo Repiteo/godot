@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include <cstdint>
 
 #ifdef __cplusplus
@@ -83,3 +85,5 @@ extern void godot_audio_script_start(float *p_in_buf, int p_in_size, float *p_ou
 #ifdef __cplusplus
 }
 #endif
+
+#endif // WEB_ENABLED

@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #include "core/os/keyboard.h"
 #include "core/templates/hash_map.h"
 
@@ -67,3 +69,5 @@ public:
 	static char32_t get_unicode_from_keysym(KeySym p_keysym);
 	static KeyLocation get_location(unsigned int p_code);
 };
+
+#endif // LINUXBSD_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "key_mapping_macos.h"
 
 #include "core/string/ustring.h"
@@ -450,3 +452,5 @@ unsigned int KeyMappingMacOS::keycode_get_native_mask(Key p_keycode) {
 	}
 	return mask;
 }
+
+#endif // MACOS_ENABLED

@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "godot_button_view.h"
 
 @implementation GodotButtonView
@@ -137,3 +139,5 @@
 }
 
 @end
+
+#endif // MACOS_ENABLED

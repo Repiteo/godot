@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "freedesktop_portal_desktop.h"
 
 #ifdef DBUS_ENABLED
@@ -1072,3 +1074,5 @@ FreeDesktopPortalDesktop::~FreeDesktopPortalDesktop() {
 }
 
 #endif // DBUS_ENABLED
+
+#endif // LINUXBSD_ENABLED

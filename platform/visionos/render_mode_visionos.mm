@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef VISIONOS_ENABLED
+
 #include "render_mode_visionos.h"
 
 #import "godot_app_delegate_service_visionos.h"
@@ -42,3 +44,5 @@ RenderModeVisionOS::Mode RenderModeVisionOS::get_mode() {
 void *RenderModeVisionOS::get_compositor_services_device() {
 	return (__bridge void *)cp_layer_renderer_get_device(GDTAppDelegateServiceVisionOS.layerRenderer);
 }
+
+#endif // VISIONOS_ENABLED

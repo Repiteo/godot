@@ -30,6 +30,8 @@
 
 #pragma once
 
+#if defined(WEB_ENABLED) && defined(EDITOR_ENABLED)
+
 #include "../remote_debugger_peer_messageport.h"
 #include "godot_js.h"
 
@@ -59,3 +61,5 @@ public:
 	EditorDebuggerServerMessagePort();
 	virtual ~EditorDebuggerServerMessagePort();
 };
+
+#endif // defined(WEB_ENABLED) && defined(EDITOR_ENABLED)

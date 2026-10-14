@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WINDOWS_ENABLED
+
 #include "core/object/object.h"
 
 class TTSDriver : public Object {
@@ -51,3 +53,5 @@ public:
 
 	virtual ~TTSDriver() {}
 };
+
+#endif // WINDOWS_ENABLED

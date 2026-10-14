@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef VISIONOS_ENABLED
+
 #import "godot_app_delegate_visionos.h"
 
 #include "godot_app_delegate_service_visionos.h"
@@ -39,3 +41,5 @@
 }
 
 @end
+
+#endif // VISIONOS_ENABLED

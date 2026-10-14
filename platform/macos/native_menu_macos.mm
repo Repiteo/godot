@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "native_menu_macos.h"
 
 #import "display_server_macos.h"
@@ -1601,3 +1603,5 @@ NativeMenuMacOS::~NativeMenuMacOS() {
 		}
 	}
 }
+
+#endif // MACOS_ENABLED

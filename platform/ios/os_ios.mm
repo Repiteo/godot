@@ -28,11 +28,11 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef IOS_ENABLED
+
 #import "os_ios.h"
 
 #import "display_server_ios.h"
-
-#ifdef IOS_ENABLED
 
 OS_IOS *OS_IOS::get_singleton() {
 	return (OS_IOS *)OS_AppleEmbedded::get_singleton();

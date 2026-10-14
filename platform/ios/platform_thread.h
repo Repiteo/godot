@@ -30,4 +30,8 @@
 
 #pragma once
 
+#ifdef IOS_ENABLED
+
 #include "drivers/apple/thread_apple.h"
+
+#endif // IOS_ENABLED

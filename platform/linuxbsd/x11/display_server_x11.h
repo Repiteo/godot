@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef LINUXBSD_ENABLED
+
 #ifdef X11_ENABLED
 
 #include "core/input/input_enums.h"
@@ -587,3 +589,5 @@ public:
 };
 
 #endif // X11_ENABLED
+
+#endif // LINUXBSD_ENABLED

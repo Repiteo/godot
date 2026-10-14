@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "core/math/rect2i.h"
 #include "core/variant/typed_array.h"
 
@@ -91,3 +93,5 @@ public:
 	String get_system_dir(int p_dir, bool p_shared_storage);
 	int get_display_rotation();
 };
+
+#endif // ANDROID_ENABLED

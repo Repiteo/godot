@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#if defined(WEB_ENABLED) && defined(EDITOR_ENABLED)
+
 #include "editor_debugger_server_messageport.h"
 
 #include "editor/editor_log.h"
@@ -95,3 +97,5 @@ Ref<EditorDebuggerServer> EditorDebuggerServerMessagePort::create(const String &
 	ERR_FAIL_COND_V(p_protocol != "messageport://", nullptr);
 	return memnew(EditorDebuggerServerMessagePort);
 }
+
+#endif // defined(WEB_ENABLED) && defined(EDITOR_ENABLED)

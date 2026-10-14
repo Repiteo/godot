@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "api/java_class_wrapper.h"
 
 #include "jni_utils.h"
@@ -2169,3 +2171,5 @@ JavaClassWrapper::JavaClassWrapper() {
 	Double_doubleValue = env->GetMethodID(bclass, "doubleValue", "()D");
 	env->DeleteLocalRef(bclass);
 }
+
+#endif // ANDROID_ENABLED

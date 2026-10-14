@@ -28,9 +28,9 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
-#include "windows_terminal_logger.h"
-
 #ifdef WINDOWS_ENABLED
+
+#include "windows_terminal_logger.h"
 
 #include "core/object/script_backtrace.h"
 #include "core/os/os.h"

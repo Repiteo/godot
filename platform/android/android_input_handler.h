@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef ANDROID_ENABLED
+
 #include "core/input/input_event.h"
 
 // This class encapsulates all the handling of input events that come from the Android UI thread.
@@ -106,3 +108,5 @@ public:
 	void process_joy_event(JoypadEvent p_event);
 	void process_key_event(int p_physical_keycode, int p_unicode, int p_key_label, bool p_pressed, bool p_echo);
 };
+
+#endif // ANDROID_ENABLED

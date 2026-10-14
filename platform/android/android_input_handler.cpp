@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef ANDROID_ENABLED
+
 #include "android_input_handler.h"
 
 #include "android_keys_utils.h"
@@ -484,3 +486,5 @@ BitField<MouseButtonMask> AndroidInputHandler::_android_button_mask_to_godot_but
 
 	return godot_button_mask;
 }
+
+#endif // ANDROID_ENABLED

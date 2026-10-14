@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef VISIONOS_ENABLED
+
 #import "godot_app_delegate_service_visionos.h"
 
 #include "core/config/project_settings.h"
@@ -141,3 +143,5 @@ static __strong cp_layer_renderer_capabilities_t _layerRendererCapabilities = ni
 }
 
 @end
+
+#endif // VISIONOS_ENABLED

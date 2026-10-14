@@ -30,6 +30,8 @@
 
 #pragma once
 
+#ifdef WEB_ENABLED
+
 #include "godot_js.h"
 
 #include "core/os/midi_driver.h"
@@ -55,3 +57,5 @@ public:
 	WASM_EXPORT static void on_midi_message(int p_device_index, int p_status, const uint8_t *p_data, int p_data_len);
 	static void _on_midi_message(int p_device_index, int p_status, const PackedByteArray &p_data, int p_data_len);
 };
+
+#endif // WEB_ENABLED

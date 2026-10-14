@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "tts_linux.h"
 
 #include "core/config/project_settings.h"
@@ -292,3 +294,5 @@ TTS_Linux::~TTS_Linux() {
 
 	singleton = nullptr;
 }
+
+#endif // LINUXBSD_ENABLED

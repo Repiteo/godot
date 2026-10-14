@@ -30,7 +30,11 @@
 
 #pragma once
 
+#ifdef VISIONOS_ENABLED
+
 #include "drivers/apple_embedded/display_layer_apple_embedded.h"
 
 @interface GDTMetalLayer : CAMetalLayer <GDTDisplayLayer>
 @end
+
+#endif // VISIONOS_ENABLED

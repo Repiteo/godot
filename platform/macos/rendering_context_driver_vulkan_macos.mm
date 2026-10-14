@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef MACOS_ENABLED
+
 #import "rendering_context_driver_vulkan_macos.h"
 
 #ifdef VULKAN_ENABLED
@@ -67,3 +69,5 @@ RenderingContextDriverVulkanMacOS::~RenderingContextDriverVulkanMacOS() {
 }
 
 #endif // VULKAN_ENABLED
+
+#endif // MACOS_ENABLED

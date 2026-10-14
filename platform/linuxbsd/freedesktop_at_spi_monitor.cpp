@@ -28,6 +28,8 @@
 /* SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.                 */
 /**************************************************************************/
 
+#ifdef LINUXBSD_ENABLED
+
 #include "freedesktop_at_spi_monitor.h"
 
 #ifdef DBUS_ENABLED
@@ -173,3 +175,5 @@ FreeDesktopAtSPIMonitor::~FreeDesktopAtSPIMonitor() {
 }
 
 #endif // DBUS_ENABLED
+
+#endif // LINUXBSD_ENABLED
